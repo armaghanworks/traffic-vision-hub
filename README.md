@@ -157,4 +157,4 @@ traffic-vision-hub/
 
 ## License
 
-This project is provided as-is for educational/demo purposes.
+This project is provided as it is for educational/demo purposes.
